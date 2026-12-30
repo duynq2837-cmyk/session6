@@ -1,0 +1,15 @@
+{
+  "name": "bai-tap-buoi-6",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.14.1",
+    "uuid": "^11.1.0"
+  }
+}
